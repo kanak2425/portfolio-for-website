@@ -53,49 +53,49 @@ export const WhyWorkWithMe: React.FC<WhyWorkWithMeProps> = ({ onOpenConsultation
       number: 10,
       suffix: '+',
       description: 'Bespoke, award-winning flagship concepts',
-      icon: <Award className="w-6 h-6 text-[#C8A96A]" />,
+      icon: <Award className="w-6 h-6 text-[#6B8050]" />,
     },
     {
       label: '100% Responsive',
       number: 100,
       suffix: '%',
       description: 'Fluid touch ergonomics across all devices',
-      icon: <Smartphone className="w-6 h-6 text-[#C8A96A]" />,
+      icon: <Smartphone className="w-6 h-6 text-[#6B8050]" />,
     },
     {
       label: 'Lightning Fast Performance',
       number: 99,
       suffix: '/100',
       description: 'Google Lighthouse page speed rating',
-      icon: <Zap className="w-6 h-6 text-[#C8A96A]" />,
+      icon: <Zap className="w-6 h-6 text-[#6B8050]" />,
     },
     {
       label: 'SEO Ready',
       number: 100,
       suffix: '%',
       description: 'Structured schema data & technical markup',
-      icon: <Search className="w-6 h-6 text-[#C8A96A]" />,
+      icon: <Search className="w-6 h-6 text-[#6B8050]" />,
     },
     {
       label: 'Modern Animations',
       number: 60,
       suffix: ' FPS',
       description: 'GSAP & WebGL hardware-accelerated interactions',
-      icon: <Sparkles className="w-6 h-6 text-[#C8A96A]" />,
+      icon: <Sparkles className="w-6 h-6 text-[#6B8050]" />,
     },
     {
       label: 'Conversion Focused',
       number: 3.4,
       suffix: 'x',
       description: 'Average client conversion rate multiplication',
-      icon: <Trophy className="w-6 h-6 text-[#C8A96A]" />,
+      icon: <Trophy className="w-6 h-6 text-[#6B8050]" />,
     },
     {
       label: 'Premium User Experience',
       number: 99.8,
       suffix: '%',
       description: 'Client approval & post-launch satisfaction',
-      icon: <ShieldCheck className="w-6 h-6 text-[#C8A96A]" />,
+      icon: <ShieldCheck className="w-6 h-6 text-[#6B8050]" />,
     },
   ];
 
@@ -105,7 +105,7 @@ export const WhyWorkWithMe: React.FC<WhyWorkWithMeProps> = ({ onOpenConsultation
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200 text-xs font-bold uppercase tracking-widest text-[#0F172A] mb-3">
-            <Trophy className="w-3.5 h-3.5 text-[#C8A96A]" />
+            <Trophy className="w-3.5 h-3.5 text-[#6B8050]" />
             Uncompromising Quality
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold font-display text-[#0F172A] tracking-tight">
@@ -128,9 +128,9 @@ export const WhyWorkWithMe: React.FC<WhyWorkWithMeProps> = ({ onOpenConsultation
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.08 }}
-              className="glass-panel p-6 rounded-3xl border border-slate-200/80 hover:border-[#C8A96A]/60 shadow-md hover:shadow-xl transition-all duration-300"
+              className="glass-panel p-6 rounded-3xl border border-slate-200/80 hover:border-[#6B8050]/60 shadow-md hover:shadow-xl transition-all duration-300"
             >
-              <div className="w-12 h-12 rounded-2xl bg-[#0F172A] border border-[#C8A96A]/30 flex items-center justify-center mb-4 shadow-sm">
+              <div className="w-12 h-12 rounded-2xl bg-[#0F172A] border border-[#6B8050]/30 flex items-center justify-center mb-4 shadow-sm">
                 {stat.icon}
               </div>
 
@@ -160,7 +160,7 @@ export const WhyWorkWithMe: React.FC<WhyWorkWithMeProps> = ({ onOpenConsultation
                 <th className="py-3 px-4">Feature / Standard</th>
                 <th className="py-3 px-4">Generic Freelancer</th>
                 <th className="py-3 px-4">Large Bloated Agency</th>
-                <th className="py-3 px-4 text-[#C8A96A] bg-[#0F172A] rounded-t-xl">Apex Studio</th>
+                <th className="py-3 px-4 text-[#6B8050] bg-[#0F172A] rounded-t-xl">Apex Studio</th>
               </tr>
             </thead>
             <tbody className="text-xs text-slate-700 font-medium divide-y divide-slate-100">

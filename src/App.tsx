@@ -5,17 +5,10 @@ import { Hero } from './components/Hero';
 import { ProjectsGrid } from './components/ProjectsGrid';
 import { CaseStudyModal } from './components/CaseStudyModal';
 import { LivePreviewModal } from './components/LivePreviewModal';
-import { Services } from './components/Services';
-import { Process } from './components/Process';
-import { WhyWorkWithMe } from './components/WhyWorkWithMe';
-import { About } from './components/About';
-import { Testimonials } from './components/Testimonials';
-import { FAQAccordion } from './components/FAQAccordion';
-import { ContactSection } from './components/ContactSection';
 import { ConsultationModal } from './components/ConsultationModal';
 import { Footer } from './components/Footer';
 
-import { PROJECTS_DATA, SERVICES_DATA, PROCESS_STEPS, TESTIMONIALS_DATA, FAQ_DATA } from './data/projectsData';
+import { PROJECTS_DATA } from './data/projectsData';
 import { Project } from './types';
 
 export default function App() {
@@ -45,7 +38,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAFAFA] text-[#111827] font-sans-body relative selection:bg-[#C8A96A] selection:text-white">
+    <div className="min-h-screen bg-[#38462B] text-white font-sans-body relative selection:bg-[#A3BC81] selection:text-[#111827] overflow-x-hidden">
       {/* Cinematic Opening Sequence */}
       {(!introSeen || isReplayingIntro) && (
         <CinematicOpening
@@ -72,39 +65,6 @@ export default function App() {
           projects={PROJECTS_DATA}
           onOpenCaseStudy={(project) => setActiveCaseStudy(project)}
           onOpenLivePreview={(project) => setActiveLivePreview(project)}
-        />
-
-        {/* Services & ROI Conversion Calculator */}
-        <Services
-          services={SERVICES_DATA}
-          onOpenConsultation={(serviceTitle) => handleOpenConsultation(serviceTitle)}
-        />
-
-        {/* Agency Process Timeline */}
-        <Process
-          steps={PROCESS_STEPS}
-          onOpenConsultation={() => handleOpenConsultation()}
-        />
-
-        {/* Animated Statistics & Why Work With Me */}
-        <WhyWorkWithMe onOpenConsultation={() => handleOpenConsultation()} />
-
-        {/* About Section & Philosophy */}
-        <About onOpenConsultation={() => handleOpenConsultation()} />
-
-        {/* Client Testimonials */}
-        <Testimonials testimonials={TESTIMONIALS_DATA} />
-
-        {/* FAQ Accordion */}
-        <FAQAccordion
-          faqs={FAQ_DATA}
-          onOpenConsultation={() => handleOpenConsultation()}
-        />
-
-        {/* Contact Section */}
-        <ContactSection
-          onOpenConsultation={() => handleOpenConsultation()}
-          prefillService={prefilledService}
         />
       </main>
 

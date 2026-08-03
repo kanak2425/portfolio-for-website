@@ -33,7 +33,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ testimonials }) => {
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200 text-xs font-bold uppercase tracking-widest text-[#0F172A] mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-[#C8A96A]" />
+            <Sparkles className="w-3.5 h-3.5 text-[#6B8050]" />
             Client Endorsements
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold font-display text-[#0F172A] tracking-tight">
@@ -57,13 +57,13 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ testimonials }) => {
             transition={{ duration: 0.5 }}
             className="glass-panel p-8 sm:p-12 rounded-3xl border border-slate-200/90 shadow-2xl relative overflow-hidden"
           >
-            <Quote className="w-20 h-20 text-[#C8A96A]/10 absolute top-6 right-6 pointer-events-none" />
+            <Quote className="w-20 h-20 text-[#6B8050]/10 absolute top-6 right-6 pointer-events-none" />
 
             {/* Rating Stars & Metric Pill */}
             <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
               <div className="flex items-center gap-1">
                 {[...Array(activeTestimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-[#C8A96A] text-[#C8A96A]" />
+                  <Star key={i} className="w-4 h-4 fill-[#6B8050] text-[#6B8050]" />
                 ))}
               </div>
 
@@ -85,7 +85,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ testimonials }) => {
                   src={activeTestimonial.avatar}
                   alt={activeTestimonial.clientName}
                   referrerPolicy="no-referrer"
-                  className="w-14 h-14 rounded-full object-cover border-2 border-[#C8A96A] shadow-md"
+                  className="w-14 h-14 rounded-full object-cover border-2 border-[#6B8050] shadow-md"
                 />
                 <div>
                   <h4 className="text-base font-bold font-display text-[#0F172A]">
@@ -94,7 +94,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ testimonials }) => {
                   <p className="text-xs text-slate-500 font-medium">
                     {activeTestimonial.role}, <span className="text-[#0F172A] font-bold">{activeTestimonial.company}</span>
                   </p>
-                  <span className="text-[10px] uppercase tracking-wider text-[#C8A96A] font-bold">
+                  <span className="text-[10px] uppercase tracking-wider text-[#6B8050] font-bold">
                     {activeTestimonial.industry}
                   </span>
                 </div>
@@ -104,7 +104,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ testimonials }) => {
               <div className="flex items-center gap-2">
                 <button
                   onClick={handlePrev}
-                  className="p-3 rounded-full bg-white border border-slate-200 text-slate-700 hover:text-[#0F172A] hover:border-[#C8A96A] transition-all shadow-sm"
+                  className="p-3 rounded-full bg-white border border-slate-200 text-slate-700 hover:text-[#0F172A] hover:border-[#6B8050] transition-all shadow-sm"
                   aria-label="Previous testimonial"
                 >
                   <ChevronLeft className="w-5 h-5" />
@@ -114,7 +114,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ testimonials }) => {
                   className="p-3 rounded-full bg-[#0F172A] text-white hover:bg-slate-800 transition-all shadow-sm"
                   aria-label="Next testimonial"
                 >
-                  <ChevronRight className="w-5 h-5 text-[#C8A96A]" />
+                  <ChevronRight className="w-5 h-5 text-[#6B8050]" />
                 </button>
               </div>
             </div>

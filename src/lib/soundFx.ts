@@ -2,7 +2,7 @@
 
 class SoundFXEngine {
   private ctx: AudioContext | null = null;
-  public isMuted: boolean = false;
+  public isMuted: boolean = true; // Muted by default for refined, non-intrusive luxury feel
 
   private initContext() {
     if (!this.ctx && typeof window !== 'undefined') {

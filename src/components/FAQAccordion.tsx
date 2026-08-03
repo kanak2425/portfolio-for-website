@@ -21,7 +21,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({ faqs, onOpenConsulta
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 text-xs font-bold uppercase tracking-widest text-[#0F172A] mb-3">
-            <HelpCircle className="w-3.5 h-3.5 text-[#C8A96A]" />
+            <HelpCircle className="w-3.5 h-3.5 text-[#6B8050]" />
             Frequently Asked Questions
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold font-display text-[#0F172A] tracking-tight">
@@ -49,7 +49,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({ faqs, onOpenConsulta
                   className="w-full p-6 text-left flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-[#0F172A] hover:text-[#2563EB] transition-colors"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="px-2.5 py-1 rounded-md text-[10px] font-extrabold uppercase tracking-widest text-[#C8A96A] bg-[#0F172A]">
+                    <span className="px-2.5 py-1 rounded-md text-[10px] font-extrabold uppercase tracking-widest text-[#6B8050] bg-[#0F172A]">
                       {faq.category}
                     </span>
                     <span>{faq.question}</span>
@@ -79,24 +79,8 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({ faqs, onOpenConsulta
             );
           })}
         </div>
-
-        {/* Bottom CTA Card */}
-        <div className="mt-12 text-center p-8 bg-slate-50 rounded-3xl border border-slate-200">
-          <h3 className="text-lg font-bold font-display text-[#0F172A]">
-            Have a question not covered here?
-          </h3>
-          <p className="text-xs text-slate-600 mt-1 mb-4">
-            I'm happy to walk through your project requirements, technical strategy, and investment structure on a free 15-minute call.
-          </p>
-          <button
-            onClick={onOpenConsultation}
-            className="px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-slate-800 rounded-full shadow transition-all inline-flex items-center gap-2"
-          >
-            <Sparkles className="w-3.5 h-3.5 text-[#C8A96A]" />
-            Ask Me Directly
-          </button>
-        </div>
       </div>
     </section>
   );
 };
+

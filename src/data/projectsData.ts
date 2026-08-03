@@ -11,7 +11,7 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: 'https://verdantcove.vercel.app/',
     heroImage: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=85',
     mobileImage: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=85',
-    mockupBgColor: 'from-amber-950/20 to-slate-900',
+    mockupBgColor: 'from-stone-950/20 to-slate-900',
     metrics: [
       { label: 'Direct Bookings', value: '+240%', subtext: 'Bypassed third-party commission fees' },
       { label: 'Revenue Growth', value: '$4.2M', subtext: 'Generated in first 6 months post-launch' },
@@ -42,7 +42,7 @@ export const PROJECTS_DATA: Project[] = [
       heroSubtitle: "Experience untamed luxury in private turquoise waters and secluded villas.",
       ctaText: "Reserve Your Villa",
       secondaryText: "Explore Private Residences",
-      accentColor: "#C8A96A",
+      accentColor: "#6B8050",
       sections: [
         { title: "The Villa Collection", content: "Overwater residences with private infinity pools and 24/7 butler service." },
         { title: "Bespoke Gastronomy", content: "Michelin-starred dining and private beach culinary experiences." },
@@ -60,7 +60,7 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: 'https://apexshine.vercel.app/',
     heroImage: 'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1600&q=85',
     mobileImage: 'https://images.unsplash.com/photo-1520050206274-a1ae44613e6d?auto=format&fit=crop&w=800&q=85',
-    mockupBgColor: 'from-slate-900 to-amber-950/20',
+    mockupBgColor: 'from-slate-900 to-stone-950/20',
     metrics: [
       { label: 'Booking Rate', value: '+310%', subtext: 'High-margin PPF & ceramic packages' },
       { label: 'Avg Order Value', value: '$2,850', subtext: 'Bespoke multi-stage detailing' },
@@ -140,7 +140,7 @@ export const PROJECTS_DATA: Project[] = [
       heroSubtitle: "Tour-level PGA instruction, TrackMan iVO4 simulators, and bespoke club fitting.",
       ctaText: "Book Swing Assessment",
       secondaryText: "Reserve Simulator Bay",
-      accentColor: "#C8A96A",
+      accentColor: "#6B8050",
       sections: [
         { title: "Tour-Level Instruction", content: "PGA certified coaches using biomechanical 3D motion capture and high-speed video." },
         { title: "VIP Simulator Bays", content: "Play over 200 world-class championship courses in climate-controlled luxury suites." },
@@ -189,7 +189,7 @@ export const PROJECTS_DATA: Project[] = [
       heroSubtitle: "Curating private island retreats, superyacht charters, and extraordinary global expeditions.",
       ctaText: "Design Your Journey",
       secondaryText: "Explore Destinations",
-      accentColor: "#C8A96A",
+      accentColor: "#6B8050",
       sections: [
         { title: "Private Island Retreats", content: "Secluded tropical sanctuaries with dedicated personal staff and private airfield transfers." },
         { title: "Aviation & Yacht Charters", content: "Global private jet fleet and superyacht access tailored to your flight schedule." },
@@ -256,7 +256,7 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: 'https://pawluxe-chi.vercel.app/',
     heroImage: 'https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=85',
     mobileImage: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=85',
-    mockupBgColor: 'from-slate-900 to-amber-900/30',
+    mockupBgColor: 'from-slate-900 to-stone-900/30',
     metrics: [
       { label: 'Suite Occupancy', value: '98%', subtext: 'Year-round hotel reservations' },
       { label: 'Add-on Services', value: '+145%', subtext: 'Spa & blueberry facial upsells' },
@@ -287,7 +287,7 @@ export const PROJECTS_DATA: Project[] = [
       heroSubtitle: "5-star boarding, organic gourmet dining, and soothing hydrotherapy spa treatments.",
       ctaText: "Reserve Suite",
       secondaryText: "Explore Spa Menu",
-      accentColor: "#C8A96A",
+      accentColor: "#6B8050",
       sections: [
         { title: "Presidential Suites", content: "Memory foam beds, ambient classical music, and private HD webcams." },
         { title: "Hydrotherapy Spa", content: "Dead Sea mud baths, blueberry facials, and paw pad conditioning." },

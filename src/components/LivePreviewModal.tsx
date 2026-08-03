@@ -36,11 +36,11 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
         {/* Top Control Header */}
         <div className="px-4 py-3 bg-slate-900 border-b border-slate-800 flex items-center justify-between gap-4 shrink-0">
           <div className="flex items-center gap-3">
-            <span className="w-3 h-3 rounded-full bg-[#C8A96A] inline-block animate-pulse" />
+            <span className="w-3 h-3 rounded-full bg-[#6B8050] inline-block animate-pulse" />
             <div>
               <h3 className="text-sm font-bold text-white font-display flex items-center gap-2">
                 {project.title}
-                <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-slate-800 text-[#C8A96A] border border-slate-700 uppercase">
+                <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-slate-800 text-[#6B8050] border border-slate-700 uppercase">
                   Interactive Demo
                 </span>
               </h3>
@@ -55,7 +55,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
             <button
               onClick={() => setDevice('desktop')}
               className={`p-1.5 rounded-full text-xs transition-colors ${
-                device === 'desktop' ? 'bg-[#0F172A] text-[#C8A96A] shadow' : 'text-slate-400 hover:text-white'
+                device === 'desktop' ? 'bg-[#0F172A] text-[#6B8050] shadow' : 'text-slate-400 hover:text-white'
               }`}
               title="Desktop View"
             >
@@ -64,7 +64,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
             <button
               onClick={() => setDevice('tablet')}
               className={`p-1.5 rounded-full text-xs transition-colors ${
-                device === 'tablet' ? 'bg-[#0F172A] text-[#C8A96A] shadow' : 'text-slate-400 hover:text-white'
+                device === 'tablet' ? 'bg-[#0F172A] text-[#6B8050] shadow' : 'text-slate-400 hover:text-white'
               }`}
               title="Tablet View"
             >
@@ -73,7 +73,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
             <button
               onClick={() => setDevice('mobile')}
               className={`p-1.5 rounded-full text-xs transition-colors ${
-                device === 'mobile' ? 'bg-[#0F172A] text-[#C8A96A] shadow' : 'text-slate-400 hover:text-white'
+                device === 'mobile' ? 'bg-[#0F172A] text-[#6B8050] shadow' : 'text-slate-400 hover:text-white'
               }`}
               title="Mobile View"
             >
@@ -99,7 +99,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
                 onClose();
                 onOpenConsultation();
               }}
-              className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-900 bg-[#C8A96A] hover:bg-amber-300 rounded-full shadow transition-all hidden sm:flex items-center gap-1.5"
+              className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-white bg-[#6B8050] hover:bg-[#7D945F] rounded-full shadow transition-all hidden sm:flex items-center gap-1.5"
             >
               <Sparkles className="w-3.5 h-3.5" />
               Build My Website
@@ -127,7 +127,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
               <div className="flex items-center gap-2">
                 <div className="flex items-center gap-1.5">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#7D945F]" />
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
                 </div>
                 <span className="text-xs font-mono text-slate-300 ml-2">
@@ -141,14 +141,14 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs font-bold text-[#C8A96A] hover:underline flex items-center gap-1"
+                    className="text-xs font-bold text-[#6B8050] hover:underline flex items-center gap-1"
                   >
                     Launch <ExternalLink className="w-3 h-3" />
                   </a>
                 )}
                 <button
                   onClick={() => setSubmittedForm(true)}
-                  className="px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-slate-900 rounded-full bg-[#C8A96A] hover:bg-amber-300 transition-colors"
+                  className="px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-slate-900 rounded-full bg-[#6B8050] hover:bg-[#7D945F] transition-colors"
                 >
                   {project.demoContent.ctaText}
                 </button>
@@ -178,7 +178,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent" />
 
                   <div className="relative z-10 max-w-2xl space-y-4">
-                    <span className="text-xs font-bold uppercase tracking-widest text-[#C8A96A] font-display">
+                    <span className="text-xs font-bold uppercase tracking-widest text-[#6B8050] font-display">
                       {project.industry} Flagship Experience
                     </span>
                     <h1 className="text-3xl md:text-5xl font-extrabold font-display leading-tight text-white">
@@ -191,7 +191,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
                     <div className="pt-2 flex flex-wrap items-center gap-3">
                       <button
                         onClick={() => setSubmittedForm(true)}
-                        className="px-6 py-3 text-xs font-bold uppercase tracking-wider text-slate-900 bg-[#C8A96A] hover:bg-amber-300 rounded-full shadow-lg transition-transform hover:scale-105 flex items-center gap-2"
+                        className="px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#6B8050] hover:bg-[#7D945F] rounded-full shadow-lg transition-transform hover:scale-105 flex items-center gap-2"
                       >
                         <span>{project.demoContent.ctaText}</span>
                         <ArrowRight className="w-3.5 h-3.5" />
@@ -242,7 +242,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
                     </p>
                     <button
                       onClick={() => setSubmittedForm(false)}
-                      className="mt-2 text-xs font-semibold text-[#C8A96A] underline"
+                      className="mt-2 text-xs font-semibold text-[#6B8050] underline"
                     >
                       Test Again
                     </button>
@@ -250,7 +250,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
                 ) : (
                   <div className="flex flex-col md:flex-row items-center justify-between gap-6">
                     <div>
-                      <span className="text-xs font-bold uppercase tracking-widest text-[#C8A96A]">
+                      <span className="text-xs font-bold uppercase tracking-widest text-[#6B8050]">
                         High-Converting Conversion Trigger
                       </span>
                       <h4 className="text-lg font-bold font-display text-white mt-1">
@@ -263,7 +263,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
 
                     <button
                       onClick={() => setSubmittedForm(true)}
-                      className="px-6 py-3 text-xs font-bold uppercase tracking-widest text-slate-900 bg-[#C8A96A] hover:bg-amber-300 rounded-full shadow-lg shrink-0 transition-transform hover:scale-105"
+                      className="px-6 py-3 text-xs font-bold uppercase tracking-widest text-white bg-[#6B8050] hover:bg-[#7D945F] rounded-full shadow-lg shrink-0 transition-transform hover:scale-105"
                     >
                       Simulate Direct Conversion
                     </button>

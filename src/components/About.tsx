@@ -29,7 +29,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
 
               {/* Glass Badge Badge Overlay */}
               <div className="absolute bottom-6 left-6 right-6 p-5 glass-panel-dark rounded-2xl border border-slate-700/80 backdrop-blur-md">
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#C8A96A] block">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B8050] block">
                   Principal Design Director & Founder
                 </span>
                 <h4 className="text-xl font-extrabold font-display text-white mt-0.5">
@@ -42,8 +42,8 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
             </div>
 
             {/* Decorative Gold Frame Corner Accent */}
-            <div className="absolute -bottom-4 -left-4 w-24 h-24 border-b-2 border-l-2 border-[#C8A96A]/60 rounded-bl-3xl pointer-events-none" />
-            <div className="absolute -top-4 -right-4 w-24 h-24 border-t-2 border-r-2 border-[#C8A96A]/60 rounded-tr-3xl pointer-events-none" />
+            <div className="absolute -bottom-4 -left-4 w-24 h-24 border-b-2 border-l-2 border-[#6B8050]/60 rounded-bl-3xl pointer-events-none" />
+            <div className="absolute -top-4 -right-4 w-24 h-24 border-t-2 border-r-2 border-[#6B8050]/60 rounded-tr-3xl pointer-events-none" />
           </motion.div>
 
           {/* Right Column: Philosophy & Bio */}
@@ -55,7 +55,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
             className="lg:col-span-7 space-y-6"
           >
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 text-xs font-bold uppercase tracking-widest text-[#0F172A]">
-              <Sparkles className="w-3.5 h-3.5 text-[#C8A96A]" />
+              <Sparkles className="w-3.5 h-3.5 text-[#6B8050]" />
               The Design Philosophy
             </div>
 
@@ -74,7 +74,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
             {/* 3 Pillars */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-100">
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#C8A96A] block mb-1">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#6B8050] block mb-1">
                   01. Trust-First
                 </span>
                 <p className="text-xs text-slate-700 font-medium">
@@ -83,7 +83,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
               </div>
 
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#C8A96A] block mb-1">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#6B8050] block mb-1">
                   02. Psychology
                 </span>
                 <p className="text-xs text-slate-700 font-medium">
@@ -92,7 +92,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
               </div>
 
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#C8A96A] block mb-1">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#6B8050] block mb-1">
                   03. Sub-Second
                 </span>
                 <p className="text-xs text-slate-700 font-medium">
@@ -110,7 +110,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
                   aria-label="Alex Morgan Signature"
                 >
                   <path d="M10,50 Q30,10 50,40 T90,20 Q120,60 140,30 T180,50 Q210,15 240,45 T290,25" />
-                  <path d="M20,65 C60,60 180,70 280,60" className="stroke-[#C8A96A] stroke-1" />
+                  <path d="M20,65 C60,60 180,70 280,60" className="stroke-[#6B8050] stroke-1" />
                 </svg>
                 <span className="text-xs font-bold uppercase tracking-widest text-slate-500 block">
                   Alex Morgan — Principal Founder & Lead Architect
@@ -122,7 +122,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
                 className="px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-slate-800 rounded-full shadow transition-all flex items-center gap-2 shrink-0"
               >
                 <span>Book Consultation</span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#C8A96A]" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#6B8050]" />
               </button>
             </div>
           </motion.div>

@@ -39,7 +39,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
             </button>
 
             <div className="flex items-center gap-2 mb-3">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest text-[#C8A96A] bg-[#C8A96A]/10 border border-[#C8A96A]/30">
+              <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest text-[#6B8050] bg-[#6B8050]/10 border border-[#6B8050]/30">
                 {project.industry} Case Study
               </span>
               <span className="text-xs text-slate-400">Client: {project.clientName}</span>
@@ -70,7 +70,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                   onClose();
                   onOpenLivePreview(project);
                 }}
-                className="px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-900 bg-[#C8A96A] hover:bg-amber-300 rounded-full shadow transition-all flex items-center gap-2"
+                className="px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white bg-[#6B8050] hover:bg-[#7D945F] rounded-full shadow transition-all flex items-center gap-2"
               >
                 <Sparkles className="w-3.5 h-3.5" />
                 Launch Interactive Simulator
@@ -83,7 +83,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                 }}
                 className="px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white bg-slate-800 hover:bg-slate-700 rounded-full border border-slate-700 transition-all flex items-center gap-2"
               >
-                <ArrowRight className="w-3.5 h-3.5 text-[#C8A96A]" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#6B8050]" />
                 Build Similar Website
               </button>
             </div>
@@ -98,7 +98,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                   <span className="text-2xl md:text-3xl font-extrabold font-display text-[#0F172A] block">
                     {metric.value}
                   </span>
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#C8A96A] block mt-1">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#6B8050] block mt-1">
                     {metric.label}
                   </span>
                   <span className="text-[11px] text-slate-500 block mt-0.5">
@@ -152,7 +152,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
 
             {/* Client Testimonial Quote */}
             <div className="pt-8 bg-slate-900 text-white p-6 rounded-2xl relative overflow-hidden">
-              <Quote className="w-12 h-12 text-[#C8A96A]/20 absolute top-4 right-4" />
+              <Quote className="w-12 h-12 text-[#6B8050]/20 absolute top-4 right-4" />
               <p className="text-base md:text-lg italic font-serif-luxury text-slate-200 relative z-10">
                 "{project.clientQuote.quote}"
               </p>
@@ -161,13 +161,13 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                   src={project.clientQuote.avatar}
                   alt={project.clientQuote.author}
                   referrerPolicy="no-referrer"
-                  className="w-10 h-10 rounded-full object-cover border border-[#C8A96A]"
+                  className="w-10 h-10 rounded-full object-cover border border-[#6B8050]"
                 />
                 <div>
                   <span className="block text-xs font-bold text-white font-display">
                     {project.clientQuote.author}
                   </span>
-                  <span className="block text-[11px] text-[#C8A96A]">
+                  <span className="block text-[11px] text-[#6B8050]">
                     {project.clientQuote.role}
                   </span>
                 </div>
@@ -188,7 +188,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
               className="w-full sm:w-auto px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-slate-800 rounded-full shadow transition-all flex items-center justify-center gap-2"
             >
               <span>Schedule Strategy Call</span>
-              <ArrowRight className="w-4 h-4 text-[#C8A96A]" />
+              <ArrowRight className="w-4 h-4 text-[#6B8050]" />
             </button>
           </div>
         </motion.div>

@@ -22,12 +22,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, activeSectio
   const navLinks = [
     { name: 'Home', href: '#hero' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Services', href: '#services' },
-    { name: 'Process', href: '#process' },
-    { name: 'About', href: '#about' },
-    { name: 'Testimonials', href: '#testimonials' },
-    { name: 'FAQ', href: '#faq' },
-    { name: 'Contact', href: '#contact' },
   ];
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -50,12 +44,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, activeSectio
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Brand Logo */}
         <a href="#hero" className="flex items-center gap-2.5 group">
-          <div className="w-9 h-9 bg-[#0F172A] rounded-sm flex items-center justify-center border border-[#C8A96A]/30 group-hover:border-[#C8A96A] transition-colors">
-            <div className="w-4 h-4 border-2 border-[#C8A96A] rotate-45 group-hover:scale-110 transition-transform" />
+          <div className="w-9 h-9 bg-[#0F172A] rounded-sm flex items-center justify-center border border-[#6B8050]/30 group-hover:border-[#6B8050] transition-colors">
+            <div className="w-4 h-4 border-2 border-[#6B8050] rotate-45 group-hover:scale-110 transition-transform" />
           </div>
           <div className="flex flex-col">
             <span className="font-display font-extrabold text-lg tracking-tighter text-[#0F172A]">
-              APEX<span className="text-[#C8A96A]">STUDIO</span>
+              APEX<span className="text-[#6B8050]">STUDIO</span>
             </span>
             <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-slate-400 -mt-0.5">
               Web Architecture
@@ -70,7 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, activeSectio
               key={link.name}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 hover:text-[#0F172A] transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#C8A96A] hover:after:w-full after:transition-all"
+              className="text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 hover:text-[#0F172A] transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#6B8050] hover:after:w-full after:transition-all"
             >
               {link.name}
             </a>
@@ -81,7 +75,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, activeSectio
         <div className="hidden sm:flex items-center gap-4">
           <button
             onClick={onOpenConsultation}
-            className="group relative inline-flex items-center justify-center gap-2 px-6 py-3 text-[11px] uppercase tracking-widest font-bold text-white bg-[#0F172A] hover:bg-[#C8A96A] hover:text-[#0F172A] transition-colors shadow-md active:scale-98"
+            className="group relative inline-flex items-center justify-center gap-2 px-6 py-3 text-[11px] uppercase tracking-widest font-bold text-white bg-[#0F172A] hover:bg-[#6B8050] hover:text-white transition-colors shadow-md active:scale-98"
           >
             <span className="relative z-10 flex items-center gap-2">
               Book Consultation
@@ -125,7 +119,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, activeSectio
               }}
               className="w-full flex items-center justify-center gap-2 py-3.5 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] rounded-full shadow-lg"
             >
-              <PhoneCall className="w-4 h-4 text-[#C8A96A]" />
+              <PhoneCall className="w-4 h-4 text-[#6B8050]" />
               Book a Free Consultation
             </button>
           </div>

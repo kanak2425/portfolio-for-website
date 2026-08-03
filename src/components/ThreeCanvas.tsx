@@ -35,7 +35,7 @@ export const ThreeCanvas: React.FC<ThreeCanvasProps> = ({ className = '', intens
     const ambientLight = new THREE.AmbientLight(0xffffff, 1.2);
     scene.add(ambientLight);
 
-    const mainLight = new THREE.DirectionalLight(0xfff5e6, 2.5); // Warm gold tint
+    const mainLight = new THREE.DirectionalLight(0xf3f7ef, 2.5); // Warm gold tint
     mainLight.position.set(10, 15, 10);
     scene.add(mainLight);
 
@@ -43,7 +43,7 @@ export const ThreeCanvas: React.FC<ThreeCanvasProps> = ({ className = '', intens
     blueLight.position.set(-10, -10, -5);
     scene.add(blueLight);
 
-    const goldLight = new THREE.PointLight(0xc8a96a, 3, 30);
+    const goldLight = new THREE.PointLight(0x6b8050, 3, 30);
     goldLight.position.set(0, 2, 5);
     scene.add(goldLight);
 
@@ -62,14 +62,14 @@ export const ThreeCanvas: React.FC<ThreeCanvasProps> = ({ className = '', intens
       ior: 1.5,
       thickness: 1.2,
       specularIntensity: 1,
-      specularColor: new THREE.Color(0xc8a96a),
+      specularColor: new THREE.Color(0x6b8050),
       clearcoat: 1,
       clearcoatRoughness: 0.1,
     });
 
     // Gold Metal Accent Material
     const goldMaterial = new THREE.MeshStandardMaterial({
-      color: 0xc8a96a,
+      color: 0x6b8050,
       metalness: 0.85,
       roughness: 0.2,
     });

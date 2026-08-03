@@ -36,7 +36,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
         particleCount: 80,
         spread: 70,
         origin: { y: 0.6 },
-        colors: ['#C8A96A', '#2563EB', '#0F172A', '#FAFAFA'],
+        colors: ['#6B8050', '#2563EB', '#0F172A', '#FAFAFA'],
       });
     } catch (err) {
       // ignore
@@ -44,17 +44,17 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
   };
 
   return (
-    <section id="contact" className="py-24 bg-[#0F172A] text-white relative overflow-hidden">
+    <section id="contact" className="py-24 bg-[#243019] text-white relative overflow-hidden border-t border-[#6B8050]/20">
       {/* Background Lighting Glow */}
-      <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-[#C8A96A]/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-40 -right-40 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-[#A3BC81]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-40 -right-40 w-[600px] h-[600px] bg-[#6B8050]/15 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left Column: Direct Inquiries & Calendar Booking */}
           <div className="lg:col-span-5 space-y-8">
             <div>
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800 text-[#C8A96A] text-xs font-bold uppercase tracking-widest border border-slate-700 mb-4">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1C2513]/80 text-[#A3BC81] text-xs font-bold uppercase tracking-widest border border-[#6B8050]/40 mb-4">
                 <Sparkles className="w-3.5 h-3.5" />
                 Inquire For Availability
               </div>
@@ -74,16 +74,16 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               {/* Email */}
               <a
                 href="mailto:hello@apexdesign.agency"
-                className="flex items-center gap-4 p-4 rounded-2xl bg-slate-900 border border-slate-800 hover:border-[#C8A96A] transition-colors group"
+                className="flex items-center gap-4 p-4 rounded-2xl bg-slate-900 border border-slate-800 hover:border-[#6B8050] transition-colors group"
               >
-                <div className="w-12 h-12 rounded-xl bg-[#0F172A] border border-slate-700 flex items-center justify-center text-[#C8A96A] group-hover:scale-105 transition-transform">
+                <div className="w-12 h-12 rounded-xl bg-[#0F172A] border border-slate-700 flex items-center justify-center text-[#6B8050] group-hover:scale-105 transition-transform">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
                   <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">
                     Direct Email
                   </span>
-                  <span className="text-sm font-bold text-white group-hover:text-[#C8A96A] transition-colors font-mono">
+                  <span className="text-sm font-bold text-white group-hover:text-[#6B8050] transition-colors font-mono">
                     hello@apexdesign.agency
                   </span>
                 </div>
@@ -112,13 +112,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               {/* Calendar Booking Trigger */}
               <button
                 onClick={onOpenConsultation}
-                className="w-full flex items-center gap-4 p-4 rounded-2xl bg-gradient-to-r from-slate-900 to-[#1E293B] border border-[#C8A96A]/40 hover:border-[#C8A96A] transition-all group text-left shadow-lg"
+                className="w-full flex items-center gap-4 p-4 rounded-2xl bg-gradient-to-r from-slate-900 to-[#1E293B] border border-[#6B8050]/40 hover:border-[#6B8050] transition-all group text-left shadow-lg"
               >
-                <div className="w-12 h-12 rounded-xl bg-[#C8A96A] flex items-center justify-center text-[#0F172A] group-hover:scale-105 transition-transform">
+                <div className="w-12 h-12 rounded-xl bg-[#6B8050] flex items-center justify-center text-[#0F172A] group-hover:scale-105 transition-transform">
                   <Calendar className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#C8A96A] block">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#6B8050] block">
                     15-Min Strategy Call
                   </span>
                   <span className="text-sm font-bold text-white group-hover:underline">
@@ -146,11 +146,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     Project Proposal Received!
                   </h3>
                   <p className="text-sm text-slate-300 max-w-md mx-auto leading-relaxed">
-                    Thank you, <span className="text-[#C8A96A] font-bold">{formData.fullName}</span>. I have received your project details and will review your requirements within 4 business hours.
+                    Thank you, <span className="text-[#6B8050] font-bold">{formData.fullName}</span>. I have received your project details and will review your requirements within 4 business hours.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="mt-4 px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-900 bg-[#C8A96A] hover:bg-amber-300 rounded-full transition-colors"
+                    className="mt-4 px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-white bg-[#6B8050] hover:bg-[#7D945F] rounded-full transition-colors"
                   >
                     Submit Another Inquiry
                   </button>
@@ -172,7 +172,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         placeholder="e.g. Julian Vance"
                         value={formData.fullName}
                         onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#C8A96A] focus:outline-none transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#6B8050] focus:outline-none transition-colors"
                       />
                     </div>
 
@@ -186,7 +186,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         placeholder="julian@resort.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#C8A96A] focus:outline-none transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#6B8050] focus:outline-none transition-colors"
                       />
                     </div>
                   </div>
@@ -201,7 +201,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         placeholder="Aetheria Resorts"
                         value={formData.company}
                         onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#C8A96A] focus:outline-none transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#6B8050] focus:outline-none transition-colors"
                       />
                     </div>
 
@@ -212,7 +212,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       <select
                         value={formData.serviceNeeded}
                         onChange={(e) => setFormData({ ...formData, serviceNeeded: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white text-sm focus:border-[#C8A96A] focus:outline-none transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white text-sm focus:border-[#6B8050] focus:outline-none transition-colors"
                       >
                         <option value="Website Design">Website Design</option>
                         <option value="Landing Pages">Landing Pages</option>
@@ -238,7 +238,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                           onClick={() => setFormData({ ...formData, budget: b })}
                           className={`py-2.5 px-3 rounded-xl text-xs font-bold transition-all ${
                             formData.budget === b
-                              ? 'bg-[#C8A96A] text-slate-950 shadow-md'
+                              ? 'bg-[#6B8050] text-white shadow-md'
                               : 'bg-slate-900 text-slate-400 border border-slate-800 hover:text-white'
                           }`}
                         >
@@ -258,13 +258,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       placeholder="Tell me about your current website challenges, conversion goals, and target launch timeline..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#C8A96A] focus:outline-none transition-colors resize-none"
+                      className="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder:text-slate-500 text-sm focus:border-[#6B8050] focus:outline-none transition-colors resize-none"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full py-4 text-xs font-bold uppercase tracking-widest text-slate-950 bg-[#C8A96A] hover:bg-amber-300 rounded-full shadow-xl transition-transform hover:scale-102 flex items-center justify-center gap-2"
+                    className="w-full py-4 text-xs font-bold uppercase tracking-widest text-white bg-[#6B8050] hover:bg-[#7D945F] rounded-full shadow-xl transition-transform hover:scale-102 flex items-center justify-center gap-2"
                   >
                     <Send className="w-4 h-4" />
                     Submit Proposal Request

@@ -38,7 +38,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
         particleCount: 100,
         spread: 80,
         origin: { y: 0.5 },
-        colors: ['#C8A96A', '#2563EB', '#0F172A', '#FAFAFA'],
+        colors: ['#6B8050', '#2563EB', '#0F172A', '#FAFAFA'],
       });
     } catch (err) {
       // ignore
@@ -57,14 +57,14 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
           {/* Header */}
           <div className="p-6 bg-[#0F172A] text-white flex items-center justify-between border-b border-slate-800">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#C8A96A] text-[#0F172A] flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-[#6B8050] text-[#0F172A] flex items-center justify-center font-bold">
                 <CalendarIcon className="w-5 h-5" />
               </div>
               <div>
                 <h3 className="text-lg font-bold font-display text-white">
                   Schedule Strategy Consultation
                 </h3>
-                <p className="text-xs text-[#C8A96A]">
+                <p className="text-xs text-[#6B8050]">
                   1-on-1 Strategy Session with Principal Designer
                 </p>
               </div>
@@ -84,7 +84,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
             {step === 1 && (
               <div className="space-y-6">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-widest text-[#C8A96A] block mb-1">
+                  <span className="text-xs font-bold uppercase tracking-widest text-[#6B8050] block mb-1">
                     Step 1 of 2: Select Date & Time
                   </span>
                   <h4 className="text-xl font-bold font-display text-[#0F172A]">
@@ -129,7 +129,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
                         onClick={() => setSelectedTime(t)}
                         className={`p-3 rounded-xl text-xs font-bold transition-all border flex items-center justify-center gap-1.5 ${
                           selectedTime === t
-                            ? 'bg-[#C8A96A] text-slate-950 border-[#C8A96A] shadow-md'
+                            ? 'bg-[#6B8050] text-white border-[#6B8050] shadow-md'
                             : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                         }`}
                       >
@@ -145,7 +145,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
                   className="w-full py-3.5 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-slate-800 rounded-full shadow transition-all flex items-center justify-center gap-2"
                 >
                   <span>Continue to Details</span>
-                  <ArrowRight className="w-4 h-4 text-[#C8A96A]" />
+                  <ArrowRight className="w-4 h-4 text-[#6B8050]" />
                 </button>
               </div>
             )}
@@ -153,7 +153,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
             {step === 2 && (
               <form onSubmit={handleBook} className="space-y-5">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-widest text-[#C8A96A] block mb-1">
+                  <span className="text-xs font-bold uppercase tracking-widest text-[#6B8050] block mb-1">
                     Step 2 of 2: Your Information
                   </span>
                   <h4 className="text-xl font-bold font-display text-[#0F172A]">
@@ -214,7 +214,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
                   </button>
                   <button
                     type="submit"
-                    className="w-2/3 py-3 text-xs font-bold uppercase tracking-wider text-slate-950 bg-[#C8A96A] hover:bg-amber-300 rounded-full shadow-lg font-bold"
+                    className="w-2/3 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#6B8050] hover:bg-[#7D945F] rounded-full shadow-lg font-bold"
                   >
                     Confirm Consultation
                   </button>
