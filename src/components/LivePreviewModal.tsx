@@ -87,10 +87,10 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-white bg-blue-600 hover:bg-blue-500 rounded-full shadow transition-all flex items-center gap-1.5"
+                className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#1C2513] bg-white hover:bg-slate-100 rounded-full shadow-lg transition-all flex items-center gap-1.5"
               >
                 <span>Open Live Vercel Site</span>
-                <ExternalLink className="w-3.5 h-3.5 text-white" />
+                <ExternalLink className="w-3.5 h-3.5 text-[#1C2513]" />
               </a>
             )}
 

@@ -2,6 +2,104 @@ import { Project, ServiceItem, ProcessStep, Testimonial, FAQItem } from '../type
 
 export const PROJECTS_DATA: Project[] = [
   {
+    id: 'elane-interior',
+    title: 'Elane Interior & Bespoke Living',
+    clientName: 'Elane Architecture & Interiors',
+    industry: 'Luxury Interior Design & Spatial Architecture',
+    category: 'Real Estate',
+    tagline: 'High-ticket architectural interior design showcase & private residential consultation funnel.',
+    liveUrl: 'https://elane-interior.vercel.app/',
+    heroImage: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=85',
+    mobileImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85',
+    mockupBgColor: 'from-stone-950/30 to-slate-900',
+    metrics: [
+      { label: 'Project Inquiries', value: '+320%', subtext: 'High-net-worth residential commissions' },
+      { label: 'Avg Contract Value', value: '$85,000', subtext: 'Full-home architectural renovations' },
+      { label: 'Portfolio Engagement', value: '5m 12s', subtext: 'Interactive 3D project gallery tours' }
+    ],
+    description: 'An editorial, warm-minimalist digital showcase designed to position Elane as an elite spatial design firm, driving qualified estate design and renovation consultations.',
+    keyFeatures: [
+      'Interactive Room-by-Room Material Palette Visualizer',
+      'High-Resolution Spatial Portfolio with Before/After Sliders',
+      'VIP Design Consultation Intake & Budget Selector',
+      'Bespoke Artisan & Furniture Sourcing Catalog'
+    ],
+    challenge: 'Previous website lacked tactile spatial depth, resulting in unqualified low-budget inquiries and failing to showcase multi-million dollar estate portfolio work.',
+    solution: 'Engineered an ultra-refined architectural portfolio with immersive project lookbooks, materiality highlights, and a structured private consultation inquiry flow.',
+    conversionStrategy: [
+      'Intake diagnostic qualifying project scope, timeline, and investment range',
+      'Editorial lookbooks featuring bespoke millwork and lighting design details',
+      'Direct WhatsApp and private studio calendar scheduling integration'
+    ],
+    clientQuote: {
+      quote: "Our new digital presence immediately elevated our market tier. We signed three flagship penthouse renovations within two months of launching.",
+      author: "Elena Rostova",
+      role: "Principal Designer & Founder, Elane Interiors",
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80"
+    },
+    demoContent: {
+      heroTitle: "Sculpting Spaces of Quiet Elegance",
+      heroSubtitle: "Bespoke interior architecture, curated materiality, and transformative residential design.",
+      ctaText: "Request Design Consultation",
+      secondaryText: "Explore Portfolio",
+      accentColor: "#FFFFFF",
+      sections: [
+        { title: "Residential Architecture", content: "End-to-end spatial planning, custom millwork, and structural interior transformations." },
+        { title: "Materiality & Curation", content: "Sourcing rare natural stones, hand-applied limewash, and bespoke artisan furnishings." },
+        { title: "Turnkey Project Execution", content: "White-glove project management from initial schematic drafts through final styling." }
+      ]
+    }
+  },
+  {
+    id: 'kavya-reserve',
+    title: 'Kavya Ocean & Mountains Reserve',
+    clientName: 'Kavya Reserve Collection',
+    industry: 'Luxury Eco-Resort & Nature Sanctuary',
+    category: 'Hospitality',
+    tagline: 'High-converting panoramic reserve flagship & private ocean villa booking portal.',
+    liveUrl: 'https://kavya-ocean-mountains-reserve.vercel.app/',
+    heroImage: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85',
+    mobileImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=85',
+    mockupBgColor: 'from-emerald-950/30 to-slate-900',
+    metrics: [
+      { label: 'Direct Bookings', value: '+265%', subtext: 'Seamless online villa reservations' },
+      { label: 'Avg Stay Value', value: '$18,400', subtext: 'Multi-night sanctuary packages' },
+      { label: 'Direct Inquiries', value: '94%', subtext: 'Private concierge itinerary requests' }
+    ],
+    description: 'A breathtaking digital sanctuary capturing the dramatic meeting of pristine ocean horizons and towering mountain forests, tailored for discerning luxury retreat seekers.',
+    keyFeatures: [
+      'Interactive Ocean & Mountain Sanctuary Map',
+      'Direct Cliffside Villa Reservation Flow',
+      'Panoramic 360° Coastal Vista & Suite Tours',
+      'Bespoke Wellness & Expedition Itinerary Builder'
+    ],
+    challenge: 'Conveying the rare grandeur of untouched coastal mountains and private reserve pavilions through a swift, high-converting digital booking journey.',
+    solution: 'Designed an elegant, editorial-grade web experience featuring expansive scenic imagery, clear suite availability cues, and direct VIP concierge inquiry routing.',
+    conversionStrategy: [
+      'Seasonal scarcity calendar badges highlighting peak ocean-view availability',
+      'Instant concierge inquiry drawer for bespoke sanctuary packages',
+      'Eco-luxury certification and sustainability pedigree trust markers'
+    ],
+    clientQuote: {
+      quote: "Apex captured the serene soul of Kavya effortlessly. Our international guest bookings surged by over 265% in the first quarter.",
+      author: "Kavya Singhania",
+      role: "Founder & Custodian, Kavya Reserve",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80"
+    },
+    demoContent: {
+      heroTitle: "Where Pristine Ocean Meets Majestic Mountain",
+      heroSubtitle: "An exclusive eco-luxury sanctuary perched between wild coastal horizons and serene peaks.",
+      ctaText: "Reserve Your Sanctuary",
+      secondaryText: "Explore The Reserve",
+      accentColor: "#6B8050",
+      sections: [
+        { title: "Cliffside Ocean Villas", content: "Cantilevered panoramic villas featuring infinity plunge pools overlooking the vast Pacific horizon." },
+        { title: "Mountain Peak Pavilions", content: "High-altitude cloud forest suites immersed in misty cedar canopy and private hot spring baths." },
+        { title: "Sanctuary Expeditions", content: "Guided coastal whale-watching, private catamaran voyages, and foraging trails with master naturalists." }
+      ]
+    }
+  },
+  {
     id: 'verdant-cove',
     title: 'Verdant Cove Resort & Villas',
     clientName: 'Verdant Hospitality Group',
@@ -91,60 +189,11 @@ export const PROJECTS_DATA: Project[] = [
       heroSubtitle: "Flawless paint correction, self-healing PPF, and hydrophobic ceramic protection.",
       ctaText: "Book Detailing Package",
       secondaryText: "Calculate Package Price",
-      accentColor: "#2563EB",
+      accentColor: "#FFFFFF",
       sections: [
         { title: "Ceramic Coatings", content: "Multi-year gloss enhancement and permanent hydrophobic shield." },
         { title: "Paint Protection Film", content: "Optically clear self-healing armor against rock chips and abrasions." },
         { title: "Paint Correction", content: "Multi-stage machine polishing removing 95%+ swirl marks." }
-      ]
-    }
-  },
-  {
-    id: 'augusta-crest',
-    title: 'Augusta Crest Golf Academy & Club',
-    clientName: 'Augusta Crest Golf Group',
-    industry: 'Golf & Executive Coaching',
-    category: 'Sports',
-    tagline: 'High-converting TrackMan simulator & PGA coaching reservation platform.',
-    liveUrl: 'https://augustacrest.vercel.app/',
-    heroImage: 'https://images.unsplash.com/photo-1535131749006-b7f58c99034b?auto=format&fit=crop&w=1600&q=85',
-    mobileImage: 'https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?auto=format&fit=crop&w=800&q=85',
-    mockupBgColor: 'from-emerald-950/30 to-slate-900',
-    metrics: [
-      { label: 'Coaching Bookings', value: '+195%', subtext: 'PGA pro private lessons' },
-      { label: 'Simulator Utilization', value: '88%', subtext: 'TrackMan bay reservations' },
-      { label: 'Membership Revenue', value: '$1.8M', subtext: 'Annual club subscriptions' }
-    ],
-    description: 'A dynamic, high-end golf academy portal featuring TrackMan simulator booking, PGA instructor bio highlights, and custom fitting session inquiries.',
-    keyFeatures: [
-      'Interactive TrackMan Simulator Bay Scheduler',
-      'PGA Pro Swing Analysis Consultation Flow',
-      'Membership Tier Comparison & Calculator',
-      'Custom Club Fitting Experience Portal'
-    ],
-    challenge: 'Managing fragmented lesson scheduling and underutilized off-peak simulator hours.',
-    solution: 'Built a sleek online booking ecosystem with dynamic pricing incentives and instant lesson confirmation.',
-    conversionStrategy: [
-      '3-step swing analysis diagnostic intake quiz',
-      'Instant TrackMan simulator bay time-slot selector with instant payment',
-      'PGA tour instructor credential highlight banners'
-    ],
-    clientQuote: {
-      quote: "Our simulator bays are filled continuously and lesson sales increased nearly 200%. Apex engineered a game-changer.",
-      author: "David Sterling, PGA",
-      role: "Director of Golf Instruction, Augusta Crest",
-      avatar: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=300&q=80"
-    },
-    demoContent: {
-      heroTitle: "Master Your Game with Precision Analytics",
-      heroSubtitle: "Tour-level PGA instruction, TrackMan iVO4 simulators, and bespoke club fitting.",
-      ctaText: "Book Swing Assessment",
-      secondaryText: "Reserve Simulator Bay",
-      accentColor: "#6B8050",
-      sections: [
-        { title: "Tour-Level Instruction", content: "PGA certified coaches using biomechanical 3D motion capture and high-speed video." },
-        { title: "VIP Simulator Bays", content: "Play over 200 world-class championship courses in climate-controlled luxury suites." },
-        { title: "Custom Club Fitting", content: "Optimize launch angles, spin rates, and smash factor with master club builders." }
       ]
     }
   },
@@ -158,7 +207,7 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: 'https://aurelia-six-ashy.vercel.app/',
     heroImage: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85',
     mobileImage: 'https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=800&q=85',
-    mockupBgColor: 'from-slate-900 to-sky-950/30',
+    mockupBgColor: 'from-slate-900 to-stone-900/30',
     metrics: [
       { label: 'Travel Inquiries', value: '+280%', subtext: 'High-intent bespoke itinerary requests' },
       { label: 'Avg Booking Value', value: '$32,500', subtext: 'Private expedition packages' },
@@ -194,55 +243,6 @@ export const PROJECTS_DATA: Project[] = [
         { title: "Private Island Retreats", content: "Secluded tropical sanctuaries with dedicated personal staff and private airfield transfers." },
         { title: "Aviation & Yacht Charters", content: "Global private jet fleet and superyacht access tailored to your flight schedule." },
         { title: "Cultural Expeditions", content: "Exclusive behind-the-scenes access to world landmarks and culinary masters." }
-      ]
-    }
-  },
-  {
-    id: 'bushido-martial-arts',
-    title: 'Bushido Martial Arts Academy',
-    clientName: 'Master Kenji Kuroda',
-    industry: 'Executive Fitness & Martial Arts',
-    category: 'Sports',
-    tagline: 'High-converting membership enrollment system for elite executive Brazilian Jiu-Jitsu.',
-    liveUrl: 'https://bushido-martial-arts.vercel.app/',
-    heroImage: 'https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=1600&q=85',
-    mobileImage: 'https://images.unsplash.com/photo-1564415315949-7a0c4c73aab4?auto=format&fit=crop&w=800&q=85',
-    mockupBgColor: 'from-slate-950 to-red-950/20',
-    metrics: [
-      { label: 'Trial Signups', value: '+180%', subtext: 'Executive introductory sessions' },
-      { label: 'Member Retention', value: '92%', subtext: 'Annual recurring membership' },
-      { label: 'Corporate Accounts', value: '+310%', subtext: 'Corporate wellness contracts' }
-    ],
-    description: 'A bold, high-contrast martial arts experience that positions discipline as executive conditioning, driving instant trial class passes and corporate team bookings.',
-    keyFeatures: [
-      'Interactive Class Schedule & Capacity Tracker',
-      '1-Click Executive Intro Trial Pass Booking',
-      'Student Belt Progression & Curriculum Portal',
-      'Corporate Performance Training Calculator'
-    ],
-    challenge: 'Old website made the dojo look intimidating to corporate executives and failed to highlight pristine safety standards and clean facilities.',
-    solution: 'Crafted a modern black-and-gold aesthetic emphasizing executive health, world-class coaching pedigree, and clean luxury facilities.',
-    conversionStrategy: [
-      'Framed introductory trial pass as an exclusive "Executive Intro Pass"',
-      'Prominently displayed corporate executive client testimonials',
-      'Clear class schedule filter by skill level and private coaching availability'
-    ],
-    clientQuote: {
-      quote: "Our membership capacity was reached within 60 days of launching the new site. Apex knows how to position premium value.",
-      author: "Master Kenji Kuroda",
-      role: "Head Instructor & Founder, Bushido",
-      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
-    },
-    demoContent: {
-      heroTitle: "Elite Martial Arts for High Performers",
-      heroSubtitle: "Master Brazilian Jiu-Jitsu & Functional Conditioning in a pristine facility.",
-      ctaText: "Claim Executive Intro Pass",
-      secondaryText: "Explore Class Schedule",
-      accentColor: "#2563EB",
-      sections: [
-        { title: "World-Class Pedigree", content: "Train under World Champion Black Belts with decades of competition experience." },
-        { title: "Executive Conditioning", content: "Tailored programs designed for busy CEO schedules focusing on resilience." },
-        { title: "Luxury Amenities", content: "Pristine mat surfaces, infrared sauna recovery, and private executive locker suites." }
       ]
     }
   },
@@ -336,7 +336,7 @@ export const PROJECTS_DATA: Project[] = [
       heroSubtitle: "4K multi-camera recording, acoustic perfection, and viral short-form editing.",
       ctaText: "Book Studio Time",
       secondaryText: "View Equipment Specs",
-      accentColor: "#2563EB",
+      accentColor: "#FFFFFF",
       sections: [
         { title: "Acoustic Suites", content: "Soundproofed studios with customizable LED set lighting and 4K cinema cameras." },
         { title: "Turnkey Editing", content: "Same-day multi-cam video switching, color grading, and audio mastering." },
@@ -354,7 +354,7 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: 'https://aura-luxe-cosmetic-sugery.vercel.app/',
     heroImage: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1600&q=85',
     mobileImage: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=85',
-    mockupBgColor: 'from-slate-900 to-indigo-950/30',
+    mockupBgColor: 'from-slate-900 to-stone-900/30',
     metrics: [
       { label: 'Consultation Leads', value: '+210%', subtext: 'Qualified surgical inquiries' },
       { label: 'Show-Up Rate', value: '94%', subtext: 'Pre-qualified consultation deposits' },
@@ -385,7 +385,7 @@ export const PROJECTS_DATA: Project[] = [
       heroSubtitle: "Board-certified aesthetic surgery focused on natural harmony and youthful elegance.",
       ctaText: "Book Private Consultation",
       secondaryText: "View Patient Transformations",
-      accentColor: "#2563EB",
+      accentColor: "#FFFFFF",
       sections: [
         { title: "Surgical Mastery", content: "State-of-the-art procedures in accredited surgical suites with double board-certified specialists." },
         { title: "Patient Confidentiality", content: "Bespoke recovery suites and private VIP entrance protocols for ultimate discretion." },

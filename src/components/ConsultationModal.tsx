@@ -38,7 +38,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
         particleCount: 100,
         spread: 80,
         origin: { y: 0.5 },
-        colors: ['#6B8050', '#2563EB', '#0F172A', '#FAFAFA'],
+        colors: ['#6B8050', '#A3BC81', '#CCDBC0', '#FAFAFA'],
       });
     } catch (err) {
       // ignore

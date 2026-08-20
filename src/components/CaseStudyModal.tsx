@@ -58,7 +58,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white bg-blue-600 hover:bg-blue-500 rounded-full shadow transition-all flex items-center gap-2"
+                  className="px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#1C2513] bg-white hover:bg-slate-100 rounded-full shadow-lg transition-all flex items-center gap-2"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                   Visit Live Vercel App
@@ -134,7 +134,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
             {/* Conversion Tactics */}
             <div className="pt-8 space-y-4">
               <h3 className="text-lg font-bold font-display text-[#0F172A] flex items-center gap-2">
-                <TrendingUp className="w-5 h-5 text-[#2563EB]" />
+                <TrendingUp className="w-5 h-5 text-[#6B8050]" />
                 High-Converting UX Architecture
               </h3>
 

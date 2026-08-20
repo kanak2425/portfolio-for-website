@@ -36,7 +36,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
         particleCount: 80,
         spread: 70,
         origin: { y: 0.6 },
-        colors: ['#6B8050', '#2563EB', '#0F172A', '#FAFAFA'],
+        colors: ['#6B8050', '#A3BC81', '#CCDBC0', '#FAFAFA'],
       });
     } catch (err) {
       // ignore

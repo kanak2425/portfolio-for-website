@@ -104,7 +104,7 @@ export const Process: React.FC<ProcessProps> = ({ steps, onOpenConsultation }) =
             </div>
 
             <span className="px-4 py-1.5 rounded-full text-xs font-bold text-slate-800 bg-slate-100 border border-slate-200">
-              Phase Artifact: <span className="text-[#2563EB]">{steps[activeStepIndex].output}</span>
+              Phase Artifact: <span className="text-[#6B8050]">{steps[activeStepIndex].output}</span>
             </span>
           </div>
 
@@ -138,7 +138,7 @@ export const Process: React.FC<ProcessProps> = ({ steps, onOpenConsultation }) =
               <button
                 disabled={activeStepIndex === steps.length - 1}
                 onClick={() => setActiveStepIndex(Math.min(steps.length - 1, activeStepIndex + 1))}
-                className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#2563EB] hover:underline disabled:opacity-30 disabled:pointer-events-none font-bold"
+                className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#6B8050] hover:underline disabled:opacity-30 disabled:pointer-events-none font-bold"
               >
                 Next Step →
               </button>

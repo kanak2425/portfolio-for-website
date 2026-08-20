@@ -16,7 +16,7 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({
 }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
 
-  const categories = ['All', 'Hospitality', 'Travel', 'Medical', 'Real Estate', 'Sports', 'Arts', 'Luxury Services'];
+  const categories = ['All', ...Array.from(new Set(projects.map((p) => p.category)))];
 
   const filteredProjects = selectedCategory === 'All'
     ? projects
@@ -136,7 +136,7 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({
                 </div>
 
                 {/* Project Title & Tagline */}
-                <h3 className="text-2xl font-bold text-[#0F172A] font-display mb-2 group-hover:text-[#2563EB] transition-colors">
+                <h3 className="text-2xl font-bold text-[#0F172A] font-display mb-2 group-hover:text-[#6B8050] transition-colors">
                   {project.title}
                 </h3>
                 <p className="text-sm text-slate-600 font-sans-body mb-4 leading-relaxed">
@@ -172,7 +172,7 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({
               <div className="pt-4 border-t border-slate-200/80 flex items-center justify-between gap-3">
                 <button
                   onClick={() => onOpenCaseStudy(project)}
-                  className="text-xs font-bold uppercase tracking-wider text-[#0F172A] hover:text-[#2563EB] flex items-center gap-1.5 group/btn"
+                  className="text-xs font-bold uppercase tracking-wider text-[#0F172A] hover:text-[#6B8050] flex items-center gap-1.5 group/btn"
                 >
                   <span>Read Case Study</span>
                   <ArrowUpRight className="w-4 h-4 text-[#6B8050] group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />

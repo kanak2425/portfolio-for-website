@@ -39,9 +39,9 @@ export const ThreeCanvas: React.FC<ThreeCanvasProps> = ({ className = '', intens
     mainLight.position.set(10, 15, 10);
     scene.add(mainLight);
 
-    const blueLight = new THREE.DirectionalLight(0x2563eb, 1.5); // Soft secondary blue reflection
-    blueLight.position.set(-10, -10, -5);
-    scene.add(blueLight);
+    const rimLight = new THREE.DirectionalLight(0xffffff, 1.5); // Crisp architectural white reflection
+    rimLight.position.set(-10, -10, -5);
+    scene.add(rimLight);
 
     const goldLight = new THREE.PointLight(0x6b8050, 3, 30);
     goldLight.position.set(0, 2, 5);

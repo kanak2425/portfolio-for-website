@@ -76,7 +76,7 @@ export const Services: React.FC<ServicesProps> = ({ services, onOpenConsultation
                   </span>
                 </div>
 
-                <h3 className="text-2xl font-bold font-display text-[#0F172A] mb-2 group-hover:text-[#2563EB] transition-colors">
+                <h3 className="text-2xl font-bold font-display text-[#0F172A] mb-2 group-hover:text-[#6B8050] transition-colors">
                   {service.title}
                 </h3>
                 <p className="text-sm text-slate-600 font-sans-body mb-6 leading-relaxed">

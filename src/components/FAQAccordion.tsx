@@ -46,7 +46,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({ faqs, onOpenConsulta
               >
                 <button
                   onClick={() => toggleFAQ(faq.id)}
-                  className="w-full p-6 text-left flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-[#0F172A] hover:text-[#2563EB] transition-colors"
+                  className="w-full p-6 text-left flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-[#0F172A] hover:text-[#6B8050] transition-colors"
                 >
                   <div className="flex items-center gap-3">
                     <span className="px-2.5 py-1 rounded-md text-[10px] font-extrabold uppercase tracking-widest text-[#6B8050] bg-[#0F172A]">
